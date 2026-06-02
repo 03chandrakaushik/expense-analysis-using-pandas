@@ -1,0 +1,11 @@
+Date,Category,Amount,PaymentMode,Note
+2026-05-01,Food,250,UPI,Lunch
+2026-05-02,Travel,120,UPI,Bus
+2026-05-03,Shopping,1500,Card,Shoes
+2026-05-04,Food,300,Cash,Dinner
+2026-05-05,Recharge,799,UPI,Mobile recharge
+2026-05-06,Entertainment,450,UPI,Movie
+2026-05-07,Travel,200,Cash,Auto
+2026-05-08,Shopping,2200,Card,Clothes
+2026-05-09,Food,180,UPI,Snacks
+2026-05-10,Education,1200,UPI,Course
